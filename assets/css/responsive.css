@@ -1,0 +1,144 @@
+@media (min-width: 992px) {
+    .brand-content {
+        position: sticky;
+        top: 100px;
+    }
+
+    .product-card {
+        min-height: max-content;
+    }
+}
+
+@media (min-width: 1200px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl {
+        max-width: 1260px;
+    }
+}
+
+@media (max-width: 1175px) {
+    a.nav-link {
+        width: max-content;
+    }
+
+    div#mainMenu {
+        padding: 20px 0px 10px;
+    }
+}
+
+@media (max-width: 1023px) {
+
+    .product-col {
+        padding: 0px 15px;
+        border-right: none;
+    }
+
+    .brand-content {
+        padding: 30px 15px 0px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .service-heading {
+        margin-bottom: 50px;
+    }
+
+    .footer-icons {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 767px) {
+    .main-header {
+        padding: 5px 0;
+    }
+
+    .logo-img {
+        height: 55px;
+    }
+
+    .hero-banner-heading {
+        font-size: 34px;
+    }
+
+    #heroSlider .carousel-control-prev,
+    #heroSlider .carousel-control-next {
+        display: none;
+    }
+
+    .hero-inner {
+        padding: 10px 0;
+    }
+
+   .hero-section {
+    min-height: 60vh;
+}
+
+    .short-lead-img {
+        height: 260px;
+    }
+
+
+
+    .all-same-heading {
+        font-size: 32px;
+    }
+
+
+    .all-same-para {
+        font-size: 16px;
+    }
+
+    .product-col {
+        padding: 0px 15px 15px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .footer-section h4,
+    .footer-section h5 {
+        margin-top: 20px;
+    }
+
+    .service-icon-div {
+        width: 70px;
+        height: 70px;
+    }
+
+    .service-icon {
+        font-size: 30px;
+    }
+
+    .fabrication-sec-img {
+        height: 290px;
+    }
+
+    .short-lead-sec {
+        overflow: hidden;
+    }
+
+    .product-card {
+        position: static;
+        flex-direction: column;
+    }
+
+    .product-img {
+        flex: none;
+        height: 200px;
+        min-height: 0;
+    }
+
+    .product-img img {
+        border-radius: 10px 10px 0px 0px;
+    }
+}
