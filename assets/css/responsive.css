@@ -85,12 +85,12 @@
     }
 
     .hero-inner {
-        padding: 10px 0;
+        padding: 65px 0;
     }
 
     .hero-section {
-        min-height: 60vh;
-    }
+    min-height: auto;
+}
 
     .short-lead-img {
         height: 260px;
