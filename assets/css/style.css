@@ -582,3 +582,25 @@ li {
     color: #690006;
     transform: translateY(-5px);
 }
+
+.new-product-sec {
+    background-color: #babbbc2b;
+    padding: 80px 0px;
+}
+
+.product-sec-img {
+    height: 420px;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.product-sec-img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.new-product-sec-heading a {
+    margin-top: 10px;
+}
