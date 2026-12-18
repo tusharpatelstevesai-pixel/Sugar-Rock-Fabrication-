@@ -191,8 +191,9 @@
     }
 
     .service-grid {
-        grid-template-columns: repeat(1, 1fr);
-    }
+    grid-template-columns: repeat(1, 1fr);
+    padding: 0px 15px;
+}
 
     .footer-section h4,
     .footer-section h5 {
@@ -250,6 +251,9 @@
     .banner-log {
         display: none;
     }
+.cta-inner {
+    padding: 20px;
+}
 }
 
 

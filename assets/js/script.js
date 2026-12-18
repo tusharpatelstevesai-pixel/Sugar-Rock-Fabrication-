@@ -33,3 +33,12 @@ window.addEventListener('scroll', () => {
     }
 });
 
+//--------------------------toggle-btn-js------------------------
+
+$(".navbar-toggler").click(function () {
+
+    $(this).toggleClass('togle');
+
+    $("html").toggleClass("myClass");
+
+});
