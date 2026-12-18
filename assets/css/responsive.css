@@ -1,8 +1,9 @@
 @media (min-width: 1200px) {
     .banner-log {
-    height: 6vw;
+        height: 6vw;
+    }
 }
-}
+
 @media (min-width: 992px) {
     .brand-content {
         position: sticky;
@@ -191,9 +192,9 @@
     }
 
     .service-grid {
-    grid-template-columns: repeat(1, 1fr);
-    padding: 0px 15px;
-}
+        grid-template-columns: repeat(1, 1fr);
+        padding: 0px 15px;
+    }
 
     .footer-section h4,
     .footer-section h5 {
@@ -251,9 +252,18 @@
     .banner-log {
         display: none;
     }
-.cta-inner {
-    padding: 20px;
-}
+
+    .cta-inner {
+        padding: 20px;
+    }
+
+    .about-sugar-image {
+        height: 280px !important;
+    }
+
+    .all-same-sub-heading {
+        font-size: 17px;
+    }
 }
 
 
