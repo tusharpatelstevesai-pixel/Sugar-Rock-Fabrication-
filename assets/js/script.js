@@ -19,3 +19,17 @@ const slider = document.getElementById("heroSlider");
 
         slider.addEventListener("slid.bs.carousel", playActiveVideo);
         playActiveVideo();
+
+
+
+        // <============ on scrll===========
+const navbar = document.querySelector('.main-header');
+
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 100) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+});
+

@@ -1,3 +1,8 @@
+@media (min-width: 1200px) {
+    .banner-log {
+    height: 6vw;
+}
+}
 @media (min-width: 992px) {
     .brand-content {
         position: sticky;
@@ -26,15 +31,83 @@
     }
 }
 
-@media (max-width: 1175px) {
+@media (max-width: 1199px) {
+    .navbar-toggler {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        margin-left: 15px;
+    }
+
+    .navbar-toggler span.navbar-toggler-icon {
+        background-image: none;
+        width: 22px;
+        height: 3px;
+        display: block;
+        background-color: #690006;
+        margin: 5px 0px;
+        transition: .5s all;
+    }
+
+    .navbar-collapse {
+        position: fixed;
+        width: 100%;
+        height: 100vh !important;
+        background-color: white;
+        left: 0;
+        top: 74px;
+        transition: transform .4s ease;
+        padding: 10px;
+        gap: 10px;
+        z-index: 99999;
+        padding-bottom: 100px;
+        overflow: auto;
+
+    }
+
+    /* default hidden */
+    .navbar-collapse:not(.show) {
+        transform: translateX(-100%);
+    }
+
+    /* open */
+    .navbar-collapse.show {
+        transform: translateX(0);
+    }
+
+    .navbar-toggler.togle span:nth-child(1) {
+        transform: rotate(45deg);
+        margin: 0;
+        position: relative;
+        top: 2px;
+        transition: .5s all;
+    }
+
+    .navbar-toggler.togle span:nth-child(2) {
+        display: none;
+        margin: 0;
+        transition: .5s all;
+    }
+
+    .navbar-toggler.togle span:nth-child(3) {
+        transform: rotate(-45deg);
+        margin: 0;
+        transition: .5s all;
+    }
+
+    .navbar-toggler:focus {
+        box-shadow: none !important;
+    }
+
+    .login-bar {
+        margin-left: auto;
+    }
+
     a.nav-link {
         width: max-content;
     }
-
-    div#mainMenu {
-        padding: 20px 0px 10px;
-    }
 }
+
 
 @media (max-width: 1023px) {
 
@@ -64,6 +137,12 @@
     .new-product-sec-heading {
         margin-bottom: 20px;
     }
+
+    .banner-log {
+        height: 50px !important;
+        top: 8% !important;
+        left: 85% !important;
+    }
 }
 
 @media (max-width: 767px) {
@@ -89,8 +168,8 @@
     }
 
     .hero-section {
-    min-height: auto;
-}
+        min-height: auto;
+    }
 
     .short-lead-img {
         height: 260px;
@@ -167,13 +246,17 @@
     .product-sec-img {
         height: 290px;
     }
+
+    .banner-log {
+        display: none;
+    }
 }
 
 
 @media (max-width: 375px) {
-.hero-btns {
-    flex-direction: column;
-    align-items: start;
-    gap: 15px;
-}
+    .hero-btns {
+        flex-direction: column;
+        align-items: start;
+        gap: 15px;
+    }
 }

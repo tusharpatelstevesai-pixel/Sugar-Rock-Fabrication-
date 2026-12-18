@@ -246,8 +246,7 @@ li {
 
 .all-same-sub-heading {
     font-family: "Gotham-bold", "Montserrat", sans-serif;
-    font-size: 16px;
-    ;
+    font-size: 24px;
     font-weight: 600;
     line-height: 100%;
     letter-spacing: 0.7px;
@@ -257,6 +256,10 @@ li {
     gap: 10px;
     color: #000000;
     text-transform: uppercase;
+}
+
+html.myClass {
+    overflow: hidden;
 }
 
 .all-same-sub-heading::after {
@@ -603,4 +606,18 @@ li {
 
 .new-product-sec-heading a {
     margin-top: 10px;
+}
+
+.banner-log {
+    position: absolute;
+    height: 70px;
+    width: max-content;
+    top: 15%;
+    left: 80%;
+    z-index: 9;
+}
+
+.banner-log img{
+    height: 100%;
+    width: 100%;
 }
