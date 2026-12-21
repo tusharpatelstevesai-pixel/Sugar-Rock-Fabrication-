@@ -256,6 +256,7 @@ li {
     gap: 10px;
     color: #000000;
     text-transform: uppercase;
+    width: max-content; 
 }
 
 html.myClass {
