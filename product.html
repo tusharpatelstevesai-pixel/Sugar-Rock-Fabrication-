@@ -61,7 +61,6 @@
         </div>
     </section>
 
-
     <section class="brand-section text-center">
         <h2 class="all-same-heading">ACM Brands</h2>
         <div class="brand-slider">
@@ -108,72 +107,6 @@
             </div>
         </div>
     </section>
-    <style>
-        .brand-section {
-            padding: 80px 0;
-            overflow: hidden;
-            width: 100%;
-        }
-
-        .brand-section h2 {
-            margin-bottom: 40px;
-        }
-
-        .brand-slider {
-            width: 100%;
-            overflow: hidden;
-            position: relative;
-        }
-
-        .brand-track {
-            display: flex;
-            align-items: center;
-            width: max-content;
-            gap: 70px;
-            animation: brandScroll 25s linear infinite;
-        }
-
-        .brand-slide {
-            width: 200px;
-            height: 100%;
-        }
-
-        .brand-slide img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-        }
-
-        .brand-slider:hover .brand-track {
-            animation-play-state: paused;
-            cursor: pointer;
-        }
-
-        @keyframes brandScroll {
-            from {
-                transform: translateX(0);
-            }
-
-            to {
-                transform: translateX(-50%);
-            }
-        }
-
-        @media (max-width: 768px) {
-            .brand-track {
-                gap: 35px;
-                animation-duration: 18s;
-            }
-
-            .brand-slide {
-                width: 130px;
-            }
-
-            .brand-slide img {
-                height: 60px;
-            }
-        }
-    </style>
 
     <section class="product-sec">
         <div class="container">

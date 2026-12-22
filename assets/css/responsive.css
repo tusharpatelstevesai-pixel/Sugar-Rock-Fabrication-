@@ -107,6 +107,10 @@
     a.nav-link {
         width: max-content;
     }
+
+    .services-detailed-content img {
+        height: 260px;
+    }
 }
 
 
@@ -280,6 +284,30 @@
     .product-cards {
         grid-template-columns: repeat(1, 1fr);
         gap: 20px;
+    }
+
+    .brand-track {
+        gap: 35px;
+        animation-duration: 18s;
+    }
+
+    .brand-slide {
+        width: 130px;
+    }
+
+    .brand-slide img {
+        height: 60px;
+    }
+
+
+    .commitment-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .services-detailed {
+        overflow: hidden;
     }
 }
 
