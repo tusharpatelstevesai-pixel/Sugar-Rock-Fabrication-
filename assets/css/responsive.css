@@ -310,6 +310,22 @@
     .services-detailed {
         overflow: hidden;
     }
+
+    .fabricated-field-Cut-img {
+        height: 250px;
+    }
+
+    .fabricated-field-Cut-sec .fabricated-field-Cut-content:first-child {
+        margin-bottom: 40px;
+    }
+
+    .fabricated-field-Cut-sec .g-5 {
+        --bs-gutter-y: 1rem;
+    }
+
+    .fabricated-field-Cut-sec, .sugar-commitment-section, .about-sugar-section {
+        overflow: hidden;
+    }
 }
 
 
