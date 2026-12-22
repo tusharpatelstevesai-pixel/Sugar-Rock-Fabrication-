@@ -111,6 +111,10 @@
     .services-detailed-content img {
         height: 260px;
     }
+
+    .product-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 
@@ -157,9 +161,7 @@
         height: 300px;
     }
 
-    .product-cards {
-        grid-template-columns: repeat(2, 1fr);
-    }
+
 }
 
 @media (max-width: 767px) {
@@ -283,7 +285,6 @@
 
     .product-cards {
         grid-template-columns: repeat(1, 1fr);
-        gap: 20px;
     }
 
     .brand-track {
