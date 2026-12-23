@@ -323,8 +323,23 @@
         --bs-gutter-y: 1rem;
     }
 
-    .fabricated-field-Cut-sec, .sugar-commitment-section, .about-sugar-section {
+    .fabricated-field-Cut-sec,
+    .sugar-commitment-section,
+    .about-sugar-section {
         overflow: hidden;
+    }
+
+    section.about-hero-sec {
+        height: auto;
+        padding: 90px 0px;
+    }
+
+    .contact-info-wrapper {
+        padding: 30px 22px;
+    }
+
+     .contact-map {
+        height: 300px;
     }
 }
 
